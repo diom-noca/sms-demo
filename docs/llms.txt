@@ -1,0 +1,7 @@
+# SMS: update a message status and download the record
+
+A prompt builds a public page with three SMS messages, and a download when a status changes.
+
+Product: https://noca.ai/integrations/sms/
+Source: https://github.com/diom-noca/sms-demo
+Organization: https://noca.ai/llms.txt
